@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Siva Elangovan: Full Stack Developer Portfolio
 
 React + Vite + Tailwind CSS v3 + Framer Motion + React Three Fiber.
@@ -77,4 +78,6 @@ The GitHub repository link for MEDICO could not be verified while building this 
 | Tailwind styles not loading | Confirm `src/index.css` is imported in `src/main.jsx`, that `postcss.config.js` and `tailwind.config.js` exist, and that `tailwindcss` is version 3 (`npm ls tailwindcss`). This project uses Tailwind v3 syntax; do not install v4 packages. |
 | Animation package problems | This project imports from `framer-motion` (v11) with React 18. If you upgrade React or switch to the `motion` package, update the imports and versions together. |
 | Windows blocks a program or binary (application control, SmartScreen, antivirus) | Do not bypass the policy. Install Node.js from the official installer or Microsoft Store, ask your administrator to allow Node.js and the project folder, or work in a location your policy permits. If a specific binary is blocked, ask IT to approve it, or develop in an approved environment such as GitHub Codespaces. |
+=======
+>>>>>>> e8b6f03dd80aa19fe79d298b23128a6ea72b44ff
 "# siva-portfolio" 
